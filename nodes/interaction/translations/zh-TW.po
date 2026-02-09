@@ -1,0 +1,90 @@
+
+# Interaction Node Translation
+# ============================
+# Traditional Chinese - Taiwan
+# ============================
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Arrow-Interaction\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# ---
+# NOTE: Built-in node translations follow the same conventions as the main `assets/translations/en.po` file.
+# ---
+
+msgid "Interaction"
+msgstr "互動選項"
+
+
+# ------------
+# console.tscn
+# ------------
+
+# !
+# msgid "[Node Name]"
+# msgstr ""
+
+# !
+# msgid "Action Choice X."
+# msgstr ""
+
+# !
+# msgid "Action Choice Y!"
+# msgstr ""
+
+# !
+# msgid "[Played Action]"
+# msgstr ""
+
+
+# --------------
+# inspector.tscn
+# --------------
+
+msgid "INTERACTION_INSPECTOR_FIELD_LINES"
+msgstr "選項"
+
+
+# ---------
+# node.tscn
+# ---------
+
+# msgid "Interaction"
+# msgstr ""
+
+
+# ------------
+# inspector.gd
+# ------------
+
+msgid "INTERACTION_INSPECTOR_MENU_APPEND_NEW_ACTION"
+msgstr "添加新選項"
+
+msgid "INTERACTION_INSPECTOR_MENU_EXTRACT_SELECTED"
+msgstr "摘取所選"
+
+msgid "INTERACTION_INSPECTOR_MENU_REPLACE_SELECTED"
+msgstr "替換所選"
+
+msgid "INTERACTION_INSPECTOR_MENU_REMOVE_SELECTED"
+msgstr "移除所選"
+
+msgid "INTERACTION_INSPECTOR_MENU_SORT_ACTIONS_AZ"
+msgstr "按字母順序排列"
+
+msgid "INTERACTION_INSPECTOR_MENU_MOVE_SELECTED_TOP"
+msgstr "移動至頂端"
+
+msgid "INTERACTION_INSPECTOR_MENU_MOVE_SELECTED_END"
+msgstr "移動至尾端"
+
+msgid "INTERACTION_INSPECTOR_MENU_MOVE_SELECTED_UP"
+msgstr "移動向前一個"
+
+msgid "INTERACTION_INSPECTOR_MENU_MOVE_SELECTED_DOWN"
+msgstr "移動向後一個"

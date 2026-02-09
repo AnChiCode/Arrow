@@ -1,0 +1,90 @@
+
+# Macro-Use Node Translation
+# ==========================
+# Traditional Chinese - Taiwan
+# ==========================
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Arrow-Macro-Use\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# ---
+# NOTE: Built-in node translations follow the same conventions as the main `assets/translations/en.po` file.
+# ---
+
+msgid "Macro Use"
+msgstr "巨集"
+
+
+# ------------
+# console.tscn
+# ------------
+
+# !
+# msgid "[Macro Title]"
+# msgstr ""
+
+msgid "MACRO_USE_CONSOLE_ACT_SKIP"
+msgstr "跳過"
+
+msgid "MACRO_USE_CONSOLE_ACT_PLAY"
+msgstr "執行"
+
+
+# --------------
+# inspector.tscn
+# --------------
+
+msgid "MACRO_USE_INSPECTOR_FIELD_MACRO"
+msgstr "巨集"
+
+msgid "MACRO_USE_INSPECTOR_APPLY_GLOBAL_MACRO_FILTERS_TOOLTIP"
+msgstr ""
+"套用全域篩選結果\n"
+"\n"
+"它將列出目前［巨集］頁籤中篩選查詢的結果清單，\n"
+"目前選擇的巨集將無視篩選，始終列於表中。"
+
+
+# ---------
+# node.tscn
+# ---------
+
+# msgid "Macro Use"
+# msgstr ""
+
+# !
+# msgid "[Macro Title]"
+# msgstr ""
+
+
+# ----------
+# console.gd
+# ----------
+
+msgid "MACRO_USE_CONSOLE_INVALID_MSG"
+msgstr "無效！"
+
+msgid "MACRO_USE_CONSOLE_UNSET_TARGET_MSG"
+msgstr "未設定巨集目標"
+
+
+# ------------
+# inspector.gd
+# ------------
+
+msgid "MACRO_USE_INSPECTOR_NONE_AVAILABLE_TXT"
+msgstr "沒有可用巨集"
+
+
+# -------
+# node.gd
+# -------
+
+msgid "MACRO_USE_NODE_NO_TARGET_MSG"
+msgstr "未設定巨集"

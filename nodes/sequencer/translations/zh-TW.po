@@ -1,0 +1,73 @@
+
+# Sequencer Node Translation
+# ==========================
+# Traditional Chinese - Taiwan
+# ==========================
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Arrow-Sequencer\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# ---
+# NOTE: Built-in node translations follow the same conventions as the main `assets/translations/en.po` file.
+# ---
+
+msgid "Sequencer"
+msgstr "序列分支"
+
+
+# ------------
+# console.tscn
+# ------------
+
+# !
+# msgid "[Name]"
+# msgstr ""
+
+# !
+# msgid "[Slots]"
+# msgstr ""
+
+msgid "SEQUENCER_CONSOLE_ACT_SKIP"
+msgstr "跳過"
+
+msgid "SEQUENCER_CONSOLE_ACT_RUN"
+msgstr "執行"
+
+
+# --------------
+# inspector.tscn
+# --------------
+
+msgid "SEQUENCER_INSPECTOR_FIELD_SEQ_LENGTH"
+msgstr "序列長度"
+
+msgid "SEQUENCER_INSPECTOR_HANDLE_WITH_CARE_EXTRA_INFO"
+msgstr ""
+"請務必謹慎使用！\n"
+"\n"
+"雖然序列節點會按接口順序執行，但根據接入節點和具體運行時實現的不同，\n"
+"它們可能會依序或並行執行，我們無法保證。\n"
+"分支運行順序的可能性會隨輸出接口數量呈指數級增長。\n"
+"\n"
+"這可能會導致許多無法預測的行為，例如以錯誤的順序使用和編輯變數、\n"
+"顯示多個等待操作的節點、或者以非預期的方式輸出內容等等。\n"
+"\n"
+"附註：\n"
+"被跳過的序列節點將會運行其最後一個輸出端。"
+
+msgid "SEQUENCER_INSPECTOR_HANDLE_WITH_CARE"
+msgstr "* 請務必謹慎使用！"
+
+
+# ---------
+# node.tscn
+# ---------
+
+# msgid "Sequencer"
+# msgstr ""

@@ -1,0 +1,1019 @@
+
+# Arrow Translation
+# =================
+# Traditional Chinese - Taiwan
+# =================
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Arrow\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+msgid "Arrow"
+msgstr "Arrow"
+
+
+# ---------
+# main.tscn
+# ---------
+
+# ~ Generational Version Code
+msgid "[v3.x]"
+msgstr ""
+
+msgid "Website"
+msgstr "官方網站"
+
+msgid "Repository"
+msgstr "儲存庫"
+
+msgid "Documentation"
+msgstr "文檔"
+
+# ~ Welcome Message Tab Name
+msgid "Hello"
+msgstr "歡迎"
+
+msgid "WELCOME_MESSAGE"
+msgstr ""
+"[b]歡迎使用 Arrow 3.x[/b]\n"
+"\n"
+"Arrow 是免費、開源的[i]遊戲敘事設計[/i]與[i]非線性互動故事[/i]創作工具。\n"
+"\n"
+"附註：\n"
+"\n"
+"[b]． PWA 資料儲存[/b]\n"
+"Arrow 網頁版使用瀏覽器存儲空間管理專案，[i]您的數據將僅存在於本地電腦。[/i]\n"
+"匯出專案：\n"
+"[indent][bgcolor=black][color=white][i][code] 資訊 (介面) > 專案 (頁籤) > 匯出 [/code][/i][/color][/bgcolor][/indent]\n"
+"刪除保存數據：\n"
+"[indent][bgcolor=black][color=white][i][code] Arrow (左上角選單按鈕) > 清除 [/code][/i][/color][/bgcolor][/indent]\n"
+"\n"
+"請參考我們的網站或 Arrow 的 GitHub 儲存庫以了解更多資訊。\n"
+"\n"
+"最誠摯的問候\n"
+"Mor. H. Golkar 與貢獻者們\n"
+
+# ~ Embedded Copyright Document Tab Name
+msgid "Copyright"
+msgstr ""
+
+# !
+# msgid "[Will be Auto-generated]"
+# msgstr ""
+
+msgid "New"
+msgstr "新增"
+
+msgid "Open"
+msgstr "開啟"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Close"
+msgstr "關閉"
+
+msgid "Preferences"
+msgstr "設置"
+
+msgid "Dismiss"
+msgstr "取消"
+
+msgid "Confirm"
+msgstr "確認"
+
+msgid "User Interface"
+msgstr "使用者介面"
+
+msgid "Theme"
+msgstr "主題"
+
+msgid "Language"
+msgstr "語言"
+
+msgid "Data Management"
+msgstr "數據管理"
+
+msgid "Work Directory"
+msgstr "專案目錄"
+
+msgid "[Working Directory Path]"
+msgstr "專案目錄"
+
+msgid "Select"
+msgstr "選擇"
+
+msgid "Reset"
+msgstr "重設"
+
+msgid "History (Undo/Redo)"
+msgstr "歷史紀錄（回復／重做）"
+
+msgid "Size"
+msgstr "數量"
+
+msgid "HISTORY_SIZE_TOOLTIP"
+msgstr ""
+"歷史紀錄數量決定了您可藉回復、重做移動的操作數。\n"
+"目前歷史功能（回復 `Ctrl + Z` 、重做 `Ctrl + Shift + Z`）\n"
+"會保存整個軟體的狀態數據，\n"
+"效能需求取決於您的裝置配置與專案內容，差異可能相當巨大。"
+
+msgid "Authors"
+msgstr "作者"
+
+msgid "Contributors"
+msgstr "貢獻者"
+
+msgid "AUID"
+msgstr ""
+
+msgid "AUID_TOOLTIP"
+msgstr ""
+"AUID(Author Unique ID) 就像是資源 UID 底下的第二個編號。\n"
+"這使多個貢獻者得以在同一個文檔編輯，\n"
+"並且不會導致 ID 彼此衝突。"
+
+msgid "ACTIVE_CONTRIBUTOR_TOOLTIP"
+msgstr ""
+"若勾選，所選作者將被視為後續資源的貢獻者。"
+
+msgid "Active Contributor"
+msgstr "啟用的貢獻者"
+
+msgid "Info"
+msgstr "資訊"
+
+# ~ Author Info Placeholder
+msgid "John Doe (contributor@project.tld)"
+msgstr "小明 (contributor@project.tld)"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Apply"
+msgstr "應用"
+
+msgid "Chapter"
+msgstr "章節"
+
+msgid "CHAPTER_ID_TOOLTIP"
+msgstr ""
+"章節 ID 是每個文檔的唯一編號（正如資源 UID 的第一個字段），\n"
+"用以避免專案分隔為多個檔案時 ID 彼此衝突。"
+
+msgid "CHAPTER_ID_UPDATE_TOOLTIP"
+msgstr ""
+"不同的章節 ID 只會影響到未來建立的 UID，\n"
+"它不會更新現有資源。"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "New Document"
+msgstr "建立專案"
+
+msgid "Title"
+msgstr "標題"
+
+msgid "Project or Chapter Title"
+msgstr "專案或章節標題"
+
+msgid "Filename"
+msgstr "檔案名稱"
+
+msgid "(without extension)"
+msgstr "（無須副檔名）"
+
+msgid "Filename's already used or invalid"
+msgstr "檔案名稱已經存在或無法使用"
+
+msgid "Full Path"
+msgstr "完整路徑"
+
+# ~ New Document Path Value Placeholder
+msgid "[Generated]"
+msgstr ""
+
+msgid "Create"
+msgstr "建立"
+
+msgid "Select Current Folder"
+msgstr "選擇當前資料夾"
+
+# !
+# msgid "[Heading]"
+# msgstr ""
+
+# !
+# msgid "[i][Message Here!][/i]"
+# msgstr ""
+
+# !
+# msgid "[Action(s)]"
+# msgstr ""
+
+msgid "Inspector"
+msgstr "資訊"
+
+msgid "Project"
+msgstr "專案"
+
+msgid "Filter Projects"
+msgstr "專案篩選"
+
+msgid "FILTER_REVERSE_TOOLTIP"
+msgstr ""
+"反向篩選\n"
+"（顯示不符合條件的內容）"
+
+msgid "SORT_AZ_OR_UID_TOOLTIP"
+msgstr ""
+"以字母排序\n"
+"（否則以 UID 排序）"
+
+# !
+# msgid "[ [color=green]Project descriptions[/color] are fetched from the notes on the [color=yellow]entry node[/color] of the selected one ]"
+# msgstr ""
+
+msgid "Set"
+msgstr "應用"
+
+msgid "Export"
+msgstr "匯出"
+
+msgid "Latest Save"
+msgstr "最新存檔"
+
+# !
+# msgid "[Timestamp]"
+# msgstr ""
+
+msgid "Revert to the Latest Save"
+msgstr "回復至最新存檔"
+
+msgid "Revert"
+msgstr "回復"
+
+msgid "Snapshots"
+msgstr "快照"
+
+msgid "Restore"
+msgstr "回復"
+
+msgid "Preview"
+msgstr "預覽"
+
+msgid "Rem."
+msgstr "移除"
+
+# ~ Node Tab Name (Inspector)
+msgid "Node"
+msgstr "節點"
+
+msgid "Unique Node Name"
+msgstr "唯一節點名稱"
+
+msgid "NODE_FOCUS_BTN_TOOLTIP"
+msgstr ""
+"前往網格上的對應節點（Ctrl + Backslash）"
+
+# ~ Node (Dev) Notes Placeholder
+msgid "[Notes]"
+msgstr "［筆記］"
+
+msgid "Previous Local History Modification"
+msgstr "前一個本機的歷史修改紀錄"
+
+msgid "Reset Node Parameters (Ctrl + Shift + Minus)"
+msgstr "重置節點參數（Ctrl + Shift + Minus）"
+
+msgid "Next Local History Modification"
+msgstr "後一個本機的歷史修改紀錄"
+
+msgid "SKIP_NODES_TOOLTIP"
+msgstr ""
+"跳過節點，使其不會產生影響。\n"
+"替代行為將依據節點類型而有所不同。"
+
+msgid "Skip"
+msgstr "跳過"
+
+msgid "Update Node (Ctrl + Shift + Plus)"
+msgstr "更新節點（Ctrl + Shift + Plus）"
+
+msgid "Locate Previous Referrer"
+msgstr "查看前一個引用"
+
+# !
+# msgid "Ref(s)"
+# msgstr ""
+
+msgid "Locate Next Referrer"
+msgstr "查看後一個引用"
+
+msgid "Scoped (Filter for Scene)"
+msgstr "僅限此場景"
+
+msgid "NODES_TAB_BLOCKER"
+msgstr ""
+"選擇要查看的節點\n"
+"或右鍵點擊網格以建立新節點"
+
+# ~ Scenes Tab Name (Inspector)
+msgid "Scenes"
+msgstr "場景"
+
+msgid "Filter Scenes"
+msgstr "篩選場景"
+
+# !
+# msgid "[ [color=green]Scene descriptions[/color] are fetched from the notes on the [color=yellow]entry node[/color] of the selected one ]"
+# msgstr ""
+
+msgid "Unique Scene Name"
+msgstr "唯一場景名稱"
+
+msgid "Macros"
+msgstr "巨集"
+
+msgid "Filter Macros"
+msgstr "篩選巨集"
+
+# !
+# msgid "[ [color=green]Macro descriptions[/color] are fetched from the notes on the [color=yellow]entry node[/color] of the selected one ]"
+# msgstr ""
+
+msgid "Unique Macro Name"
+msgstr "唯一巨集名稱"
+
+# !
+# msgid "Instance(s)"
+# msgstr ""
+
+# ~ Variables Tab Name (Inspector)
+msgid "Variables"
+msgstr "變數"
+
+# ~ Used in Multiple Selectors
+msgid "Variable"
+msgstr "變數"
+
+msgid "Filter Variables"
+msgstr "篩選變數"
+
+msgid "Filter by Type"
+msgstr "以類型篩選"
+
+msgid "Any"
+msgstr "全部"
+
+msgid "Num"
+msgstr "數字"
+
+msgid "Str"
+msgstr "字串"
+
+msgid "Bool"
+msgstr "布林"
+
+msgid "Name"
+msgstr "名稱"
+
+msgid "Unique Variable Name"
+msgstr "唯一變數名稱"
+
+msgid "Initial"
+msgstr "初始值"
+
+msgid "Str Value"
+msgstr "字串值"
+
+msgid "True"
+msgstr "真"
+
+msgid "False"
+msgstr "假"
+
+# !
+# msgid "Reference(s)"
+# msgstr ""
+
+msgid "Characters"
+msgstr "角色"
+
+msgid "Filter Characters"
+msgstr "篩選角色"
+
+msgid "Unique Character Name"
+msgstr "唯一角色名稱"
+
+msgid "No Initial Tag"
+msgstr "沒有初始化標籤"
+
+msgid "Key"
+msgstr "鍵"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Oversets (adds or updates) a tag"
+msgstr "更新標籤（新增，若已存在則更新舊有內容）"
+
+# !
+# msgid "Appearance(s)"
+# msgstr ""
+
+msgid "Console"
+msgstr "控制台"
+
+msgid "No Initial Tags"
+msgstr "沒有初始化標籤"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Hides Console Preserving the State"
+msgstr "隱藏控制台並保留狀態"
+
+msgid "Clears Console & State of Play"
+msgstr "清除控制台與執行狀態"
+
+msgid "Clear"
+msgstr "清空"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Filter Node Types"
+msgstr "篩選節點類型"
+
+msgid "Insert"
+msgstr "插入"
+
+msgid "Clear Clipboard"
+msgstr "清除剪貼簿"
+
+msgid "Copy Node(s)"
+msgstr "複製節點"
+
+msgid "Cut Node(s)"
+msgstr "剪下節點"
+
+msgid "Paste Node(s)"
+msgstr "貼上節點"
+
+msgid "Remove Node(s)"
+msgstr "移除節點"
+
+# !
+# msgid "[New Version ?]"
+# msgstr ""
+
+msgid "History Undo (Ctrl + Z)"
+msgstr "返回上一步（Ctrl + Z）"
+
+msgid "History Redo (Ctrl + Shift + Z)"
+msgstr "重做下一步（Ctrl + Shift + Z）"
+
+# !
+# msgid "[Project Title]"
+# msgstr ""
+
+msgid "Play from Project Entry (F4)"
+msgstr "自專案進入點開始播放（F4）"
+
+msgid "Play from Scene Entry (F5)"
+msgstr "自場景進入點開始播放（F5）"
+
+msgid "Show Console (F6)"
+msgstr "顯示控制台（F6）"
+
+msgid "Play Selected Node (F7)"
+msgstr "自所選節點開始播放（F7）"
+
+msgid "Save Document (Ctrl + S)"
+msgstr "保存專案（Ctrl + S）"
+
+msgid "Save"
+msgstr "保存"
+
+# !
+# msgid "[Current Scene]"
+# msgstr ""
+
+msgid "Query"
+msgstr "查詢"
+
+# !
+# msgid "[Mode]"
+# msgstr ""
+
+msgid "SCOPED_QUERY_TOOLTIP"
+msgstr ""
+"僅篩選場景"
+"（否則自整個專案篩選）"
+
+msgid "Query (Ctrl + Q)"
+msgstr "查詢（Ctrl + Q）"
+
+msgid "Locate Previous Match (Ctrl + 1)"
+msgstr "定位至前一個符合對象（Ctrl + 1）"
+
+# !
+# msgid "[S:T Matches]"
+# msgstr ""
+
+msgid "Locate Next Match (Ctrl + 2)"
+msgstr "定位至後一個符合對象（Ctrl + 2）"
+
+msgid "Toggle Inspector Panel (Ctrl + P)"
+msgstr "切換顯示資訊介面"
+
+msgid "Inspect."
+msgstr "資訊"
+
+msgid "Quick Pref."
+msgstr "快捷設置"
+
+
+# ----------------------------
+# scripts/core/central_mind.gd
+# ----------------------------
+
+msgid "Discarding New Project ?"
+msgstr "捨棄此專案？"
+
+msgid "PROJECT_DISCARD_WARNING"
+msgstr ""
+"［%s］已被編輯過了，\n"
+"建立新的空白專案將會捨棄所有未存檔內容。"
+
+msgid "OK! Proceed Anyway"
+msgstr "是的，直接執行"
+
+msgid "Lost Project!"
+msgstr "丟失專案！"
+
+msgid "LOST_PROJECT_WARNING"
+msgstr ""
+"我們無法找到或讀取所選的專案（~ %s）。\n"
+"此檔案可能由於權限不足或遺失（如檔名已修改或被刪除）而無法訪問，\n"
+"若專案列表損毀也可能導致此問題。"
+
+msgid "Expected file: "
+msgstr "預期檔案："
+
+msgid "Unlist Project"
+msgstr "未列出的專案"
+
+msgid "Overriding Unsaved Project ?"
+msgstr "覆蓋未存檔的專案？"
+
+msgid "UNSAVED_PROJECT_WARNING"
+msgstr ""
+"［%s］已被編輯且尚未保存，\n"
+"開啟另一個專案將導致未保存內容被捨棄。\n"
+"請問您確定要執行嗎？"
+
+msgid "Yes, Open"
+msgstr "是的，開啟專案"
+
+msgid "Are you sure ?!"
+msgstr "您確定嗎？"
+
+msgid "UNSAVED_CHANGES_WARNING"
+msgstr ""
+"［%s］已被編輯且尚未保存，\n"
+"退出本軟體將導致未保存內容被捨棄。"
+
+msgid "Close Anyway"
+msgstr "是的，退出並關閉"
+
+msgid "Save Project"
+msgstr "保存專案"
+
+msgid "PROJECT_REVERT_WARNING"
+msgstr ""
+"您將把目前專案還原至上一次保存的狀態，\n"
+"這個行為將捨棄所有變更、歷史紀錄，並從檔案中重新開啟此專案。"
+
+msgid "Revert; I'm Sure"
+msgstr "是的，還原至存檔"
+
+msgid "UPDATE_CHAPTER_ID_NOTIFICATION"
+msgstr ""
+"新的章節 ID 將改變這個專案的資源 UID，\n"
+"您僅在將專案拆分為多個檔案，並且希望避免 ID 衝突時會需要這麼做。\n"
+"\n"
+"請注意：此操作將只會影響新的資源 UID ，例如新節點、新章節等。\n"
+"先前建立的內容（包含預設節點）將會保持不變。"
+
+msgid "OK; Update"
+msgstr "是的，更新 ID"
+
+msgid "Invalid Operation!"
+msgstr "操作異常！"
+
+msgid "PROJECT_ENTRY_IN_MACRO_ERROR"
+msgstr "巨集為可重複使用的場景，它並非設計作為專案進入點。"
+
+msgid "Unsafe Operation Ignored!"
+msgstr "已忽略危險操作！"
+
+msgid "USED_RESOURCE_NOT_REMOVED"
+msgstr "這個資源無法被移除，因為它仍被其他資源引用。"
+
+msgid "MAY_BE_USED_SCENE_NOT_REMOVED"
+msgstr "例如：一個子節點可能作為另一個節點的連結對象而被引用。"
+
+msgid "Referenced resource(s): "
+msgstr "引用資源："
+
+msgid "REFERENCED_RESOURCE_NOT_REMOVED"
+msgstr ""
+"至少有一個您想移除的資源被其他資源或節點所引用。\n"
+"為保持連結安全，我們無法執行這個操作，除非您移除所有相關引用。"
+
+# ~ On clipboard move (pull) operation
+msgid "Unsafe Move Detected!"
+msgstr "偵測到危險的移動！"
+
+msgid "IMMOVABLE_NODES_ERROR"
+msgstr "為保持連結安全，我們無法移動全部或部份所選節點（例如：場景進入點）。"
+
+msgid "Immovable(s): "
+msgstr "無法移動："
+
+msgid "Move What's Safe (%s)"
+msgstr "僅移動安全對象（共計 %s）"
+
+msgid "Merger Detected [Experimental!]"
+msgstr "合併偵測到的對象［實驗功能！］"
+
+msgid "MERGER_OPERATION_DESCRIPTION"
+msgstr ""
+"您正試圖貼上來自［{origin}］（章節［{cid}］），的：{statistics}\n"
+"其中包含 {main_count} 個主要資源，其餘是引用對象。"
+
+msgid "SCENES_FIELD_NAME"
+msgid_plural "SCENES_FIELD_NAME_PLURAL"
+msgstr[0] "場景"
+msgstr[1] "場景(s)"
+
+msgid "MACROS_FIELD_NAME"
+msgid_plural "MACROS_FIELD_NAME_PLURAL"
+msgstr[0] "巨集"
+msgstr[1] "巨集(s)"
+
+msgid "NODES_FIELD_NAME"
+msgid_plural "NODES_FIELD_NAME_PLURAL"
+msgstr[0] "節點"
+msgstr[1] "節點(s)"
+
+msgid "VARIABLES_FIELD_NAME"
+msgid_plural "VARIABLES_FIELD_NAME_PLURAL"
+msgstr[0] "變數"
+msgstr[1] "變數(s)"
+
+msgid "CHARACTERS_FIELD_NAME"
+msgid_plural "CHARACTERS_FIELD_NAME_PLURAL"
+msgstr[0] "角色"
+msgstr[1] "角色(s)"
+
+msgid "MERGER_OPERATION_STRATEGY_CHOICE"
+msgstr "請選擇您在資源帶有相同 UID 時的合併方式："
+
+msgid "Reuse"
+msgstr "重用"
+
+msgid "Recreate"
+msgstr "重建"
+
+msgid "NO_SAVE_IN_SNAPSHOT_PREVIEW"
+msgstr ""
+"我們無法在快照預覽模式下保存專案。\n"
+"若您希望保留快照中的修改，請以此建立新的快照，"
+"或者復原此快照為使用中的專案草稿，並保存它。\n"
+"您也可以匯出快照，並作為新專案開啟。"
+
+msgid "PROJECT_REMOVAL_PROMPT"
+msgstr ""
+"您即將移除列表中的專案：「[i]{name}[/i]（{pid}）」。\n"
+"若移出列表，檔案本身將保留並僅在列表上刪去；\n"
+"請注意：刪除的專案檔案將無法恢復。"
+
+msgid "Project file: `%s`"
+msgstr "專案檔案：「%s」"
+
+msgid "Delete File!"
+msgstr "刪除檔案！"
+
+msgid "Unlist"
+msgstr "移出列表"
+
+msgid "SNAPSHOT_RESTORATION_PROMPT"
+msgstr ""
+"您將恢復至快照 [i]`v%s`[/i]。\n"
+"這項操作將會覆蓋目前軟體的專案狀態，"
+"但是存檔（除非是在之後儲存）或其他快照不會改變。\n"
+"若您希望在未來使用目前的草稿，"
+"請確保在執行恢復前關閉預覽並保存快照。"
+
+msgid "Restore; I'm Sure"
+msgstr "是的，恢復至快照"
+
+msgid "Invalid Project File!"
+msgstr "無效的專案檔案！"
+
+msgid "INVALID_PROJECT_FILE_IMPORT"
+msgstr ""
+"我們無法驗證與匯入所選擇的檔案。\n"
+"該檔案可能屬於不支援的格式，或者已經損毀。"
+
+msgid "Quick Re-Export Not Available!"
+msgstr "快速再次匯出無法執行！"
+
+msgid "QUICK_REEXPORT_NOT_YET"
+msgstr ""
+"您尚未在目前階段匯出過此專案。"
+"這個快捷鍵允許您使用與前一次同樣的路徑和格式再次匯出專案，"
+"請先匯出一次您的專案（經由[i]`資訊（介面） > 專案（頁籤） > 匯出`[/i]）"
+
+msgid "IO Operation Failed!"
+msgstr "讀寫操作失敗！"
+
+msgid "EXPORT_IO_FAILED"
+msgstr ""
+"我們無法寫入目標路徑或從運行時模板檔案讀取資料。\n"
+"請確認 Arrow 是否擁有所需的檔案讀寫權限。"
+
+msgid "Error!"
+msgstr "錯誤！"
+
+msgid "SHOW_ERROR_FALLBACK_MSG"
+msgstr "發生了尚不確定的錯誤，請確認輸出日誌（stdout）以取得更多資訊。"
+
+
+# -------------------
+# scripts/settings.gd
+# -------------------
+
+msgid "Select an Arrow Document"
+msgstr "選擇 Arrow 檔案"
+
+msgid "Save Document"
+msgstr "保存檔案"
+
+msgid "Export as JSON"
+msgstr "匯出為 JSON 格式"
+
+msgid "Export Playable HTML"
+msgstr "匯出為可播放的 HTML 格式"
+
+msgid "Export CSV (Translation)"
+msgstr "匯出為 CSV 格式（用於多語言）"
+
+msgid "Select App Local Directory"
+msgstr "選擇軟體本機目錄"
+
+
+# -------------------------------------
+# scripts/core/configuration_handler.gd
+# -------------------------------------
+
+msgid "NO_ALD_ACCESS"
+msgstr "無法訪問作業目錄！"
+
+msgid "UNABLE_TO_ACCESS_ALD_MSG"
+msgstr ""
+"我們無法訪問所選的軟體本機或作業目錄。\n"
+"這可能是由於缺少該目錄的讀寫權限，"
+"將改用前一次確認的目錄。"
+
+
+# --------------------------
+# scripts/editor/app_menu.gd
+# --------------------------
+
+msgid "Fullscreen (F11)"
+msgstr "全螢幕（F11）"
+
+msgid "Exit Fullscreen (F11)"
+msgstr "退出全螢幕（F11）"
+
+msgid "Stay Above"
+msgstr "置頂在畫面最上方"
+
+msgid "Leave Above"
+msgstr "取消置頂"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "About"
+msgstr "關於"
+
+msgid "Quit"
+msgstr "退出 Arrow"
+
+msgid "BROWSER_STORAGE_CLEAR_PROMPT"
+msgstr ""
+"您將清除瀏覽器儲存空間。\n"
+"這會自 Arrow 的瀏覽器虛擬檔案系統中永久移除所有保存數據，\n"
+"這些數據無法被復原。"
+
+msgid "Ok; Terminate!"
+msgstr "是的，清除所有數據！"
+
+
+# ---------------------------------
+# scripts/editor/grid_graph_edit.gd
+# ---------------------------------
+
+msgid "Unable to Remove!"
+msgstr "無法移除！"
+
+msgid "UNABLE_TO_REMOVE_FROM_GRID"
+msgstr ""
+"至少一個所選的節點無法被移除。\n"
+"為保持連結安全，我們無法移除被其他資源所依賴的節點，\n"
+"由場景或專案使用中的進入點也不能移除。"
+
+msgid "Non-removable(s): "
+msgstr "不可移除："
+
+
+# -----------------------------------
+# scripts/editor/new_release_check.gd
+# -----------------------------------
+
+msgid "NEW_VERSION_RELEASE_MSG"
+msgstr "新的 Arrow %s 已發布！"
+
+
+# -----------------------
+# scripts/editor/query.gd
+# -----------------------
+
+msgid "QUERY_MATCH_OPTION_BUTTON_TEXT_TEMPLATE"
+msgstr "{current} : {total} 符合對象"
+
+msgid "QUERY_MATCH_ITEM_TEXT_TEMPLATE"
+msgstr "{name} - {capitalized_type}"
+
+msgid "Any Match"
+msgstr "任意"
+
+msgid "Including"
+msgstr "包含"
+
+msgid "Exact Match"
+msgstr "完全符合"
+
+msgid "RegEx"
+msgstr ""
+
+
+# -----------------------------------
+# scripts/editor/quick_preferences.gd
+# -----------------------------------
+
+msgid "Auto Inspection"
+msgstr "自動展開節點資訊"
+
+msgid "Auto Node Update"
+msgstr "自動更新節點"
+
+msgid "Reset on Reinspection"
+msgstr "重新查看資訊時重設未更新修改"
+
+msgid "Quick Node Insertion"
+msgstr "拉出連結時快捷插入節點"
+
+msgid "Connection Assist"
+msgstr "連結程式資源"
+
+msgid "Auto Rebuild Runtime(s)"
+msgstr "自動重編譯運行時"
+
+
+# --------------------------------
+# scripts/editor/panels/authors.gd
+# --------------------------------
+
+msgid "ACTIVE_AUTHOR_MARKER"
+msgstr "[✓] "
+
+
+# ---------------------------------------------
+# scripts/editor/panels/console_status_codes.gd
+# ---------------------------------------------
+
+msgid "CONSOLE_STATUS_END_EDGE_MESSAGE"
+msgstr "◆ EOL: {name} ({uid})"
+
+msgid "CONSOLE_STATUS_NO_DEFAULT_MESSAGE"
+msgstr "⚠ 沒有預設值：{name} ({uid})"
+
+
+# --------------------------------
+# scripts/editor/panels/console.gd
+# --------------------------------
+
+msgid "CONSOLE_CLEARANCE_PREVENTION_MESSAGE"
+msgstr "忽略清除"
+
+msgid "Auto-scroll"
+msgstr "自動捲動"
+
+msgid "Allow Auto-play"
+msgstr "允許自動播放"
+
+msgid "Prevent Clearance"
+msgstr "防止清除"
+
+msgid "Show Skipped Nodes"
+msgstr "顯示被跳過的節點"
+
+msgid "Inspect Variables"
+msgstr "查看變數"
+
+msgid "Inspect Character Tags"
+msgstr "查看角色標籤"
+
+
+# -----------------------------------------
+# scripts/editor/panels/inspector_[type].gd
+# -----------------------------------------
+
+msgid "TYPE_INSPECTOR_RAW_UID_HINT"
+msgstr "\n ［點擊按鈕以複製］"
+
+msgid "RESOURCE_PERMANENT_REMOVAL_WARNING"
+msgstr ""
+"您將永久移除{field_name}的［{res_name}］"
+"確定要這麼做嗎？"
+
+msgid "Yes, Remove"
+msgstr "是的，移除資源"
+
+
+# ---------------------------------------------------
+# scripts/editor/panels/inspector_project_new_menu.gd
+# ---------------------------------------------------
+
+msgid "New Blank Project"
+msgstr "新的空白專案"
+
+msgid "Save Current & Continue"
+msgstr "保存當前專案並繼續使用"
+
+msgid "Load Project"
+msgstr "載入專案"
+
+msgid "Import Project File"
+msgstr "匯入專案檔案"
+
+
+# -----------------------------------------------------
+# scripts/editor/panels/inspector_project_properties.gd
+# -----------------------------------------------------
+
+msgid "Save a Copy"
+msgstr "另存新檔"
+
+msgid "Download a Copy"
+msgstr "下載副本"
+
+msgid "Export JSON"
+msgstr "匯出為 JSON 格式"
+
+msgid "Export HTML"
+msgstr "匯出為 HTML 格式"
+
+msgid "Export CSV"
+msgstr "匯出為 CSV 格式"
+
+msgid "Invalid Filename!"
+msgstr "異常檔案名稱！"
+
+msgid "INVALID_FILENAME_MSG"
+msgstr "請選擇名稱符合需求或至少一字元長度的檔案"
+
+
+# ---------------------------------------------
+# scripts/editor/panels/preferences_ald_menu.gd
+# ---------------------------------------------
+
+msgid "ALD_PRESET_USER_DIR"
+msgstr "操作系統預設軟體本機目錄"
+
+msgid "ALD_PRESET_RES_DIR"
+msgstr "與 Arrow 執行檔關聯"
